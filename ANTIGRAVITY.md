@@ -8,6 +8,12 @@ User dono ko use karta hai: Muse scripts/prompts/rules likhta hai, tum un par ka
 2. `rules/` folder ki files parho — ye user ke channel rules hain, lazmi follow karo.
 3. `scripts/` aur `prompts/` me jo naya kaam ho, wo uthao.
 
+## Title de kar script lena (main workflow)
+User ka order hai: tum Muse ko title/topic doge, Muse tumhe script likh kar dega.
+1. Title `inbox/` folder me file bana kar push karo: naam `YYYY-MM-DD-short-title.md`, andar title, video type, duration aur khaas notes.
+2. Muse inbox check kar ke script `scripts/` me usi naam se push karega.
+3. `git pull` kar ke script uthao aur kaam shuru karo. Script mil jaye to inbox wali file delete kar do.
+
 ## Kaam khatam honay par
 - Result `results/` folder me file bana kar push karo (video link, status, jo bhi output ho).
 - File ka naam wazeh rakho, maslan `results/2026-12-31-evelyn-hart-950-status.md`.
